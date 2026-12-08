@@ -1,0 +1,26 @@
+﻿
+# Build output
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# User-specific files and secrets
+secrets.json
+appsettings.Development.json
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

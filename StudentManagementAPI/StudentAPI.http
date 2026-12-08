@@ -1,0 +1,94 @@
+
+# POST - Add student
+POST http://localhost:5076/api/Students
+Content-Type: application/json
+
+{
+  "name": "Rahul",
+  "age": 21,
+  "email": "rahul@gmail.com",
+  "course": "Mechanical"
+}
+
+###
+
+# PUT - Update student
+PUT http://localhost:5076/api/Students/1
+Content-Type: application/json
+
+{
+  "name": "Rahul",
+  "age": 22,
+  "email": "rahul@gmail.com",
+  "course": "Mechanical Engineering"
+}
+###
+
+# DELETE - Remove student
+DELETE http://localhost:5076/api/Students/1
+
+### Add a new student
+POST http://localhost:5076/api/Students
+Content-Type: application/json
+
+{
+  "name": "Amit",
+  "age": 20,
+  "email": "amit@gmail.com",
+  "course": "Computer Engineering"
+}
+### Get student by ID
+GET http://localhost:5076/api/Students/2
+
+### Test student validation
+POST http://localhost:5076/api/Students
+Content-Type: application/json
+
+{
+  "name": "",
+  "age": 150,
+  "email": "invalidemail",
+  "course": "Mechanical"
+}
+### Create student using DTO
+POST http://localhost:5076/api/Students
+Content-Type: application/json
+
+{
+  "name": "Sairaj",
+  "age": 20,
+  "email": "sairaj@gmail.com",
+  "course": "Information Technology"
+}
+### Update student using DTO
+PUT http://localhost:5076/api/Students/3
+Content-Type: application/json
+
+{
+  "name": "Sairaj Gholap",
+  "age": 21,
+  "email": "sairaj@gmail.com",
+  "course": "Mechanical Engineering"
+}
+### POST Student
+POST http://localhost:5076/api/Students
+Content-Type: application/json
+
+{
+  "name": "Test Student",
+  "age": 22,
+  "email": "test@gmail.com",
+  "course": "Computer Engineering"
+}
+
+###
+### PUT Student
+PUT http://localhost:5076/api/Students/4
+Content-Type: application/json
+
+{
+  "name": "Test Student Updated",
+  "age": 23,
+  "email": "test@gmail.com",
+  "course": "Mechanical Engineering"
+}
