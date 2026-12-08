@@ -177,3 +177,8 @@ Through this project, I gained practical experience in:
 **Framework:** ASP.NET Core Web API  
 **Database:** SQL Server  
 **Language:** C#
+## API Documentation – Swagger
+
+The following screenshot shows the Swagger UI documentation for the Student Management API.
+
+![Swagger API Overview](Screenshots/swagger-overview.png)
